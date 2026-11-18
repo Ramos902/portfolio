@@ -26,6 +26,7 @@ RamosPortfolio/
     │   ├── AboutStack.astro           → Seção Sobre + cards de tecnologias
     │   ├── Projects.astro             → Cards de projetos com efeito 3D
     │   ├── BlogPost.astro             → Layout de post individual
+    │   ├── Comments.astro             → Comentários em threads via Giscus
     │   └── Loader.astro               → Tela de carregamento com barra de progresso
     ├── content/
     │   └── blog/
@@ -123,6 +124,16 @@ tags: ["tag1", "tag2"]
  
 ---
  
+## Comentários no Blog (Giscus)
+
+Os artigos do blog possuem sistema de comentários em threads aninhadas e reações via **Giscus** (`src/components/Comments.astro`), integrado ao **GitHub Discussions** do repositório `Ramos902/portfolio`:
+
+- **Categoria:** `General`
+- **Mapeamento:** `pathname` (uma discussão por post)
+- **Tema:** sincronizado automaticamente entre `light` e `transparent_dark` de acordo com o `data-theme` do site
+
+---
+
 ## Configuração do Projeto
  
 **`astro.config.mjs`**
