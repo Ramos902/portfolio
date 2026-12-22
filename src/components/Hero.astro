@@ -1,5 +1,5 @@
 ---
-const roles = ["Backend Developer", "C# .NET Dev", "Técnico em T.I"];
+const roles = ["Software Developer", "Fullstack .NET", "Infra & Automação"];
 ---
 
 <section id="hero" class="hero">
@@ -12,21 +12,26 @@ const roles = ["Backend Developer", "C# .NET Dev", "Técnico em T.I"];
         João Pedro<br />
         <span class="highlight" data-text="Ramos">Ramos</span> Moraes
       </h1>
-      <p class="hero-role">C# .NET Backend Developer | Técnico em T.I</p>
+      <p class="hero-role">Desenvolvedor Fullstack · C# / .NET · T.I</p>
       <ul class="hero-stack">
         <li>C#</li>
         <li>.NET</li>
         <li>PostgreSQL</li>
-        <li>Angular</li>
+        <li>Docker</li>
+        <li>Infraestrutura</li>
+        <li>Redes</li>
       </ul>
-      <a href="#projetos" class="btn hero-btn">Ver Projetos</a>
+      <div class="hero-actions">
+        <a href="#projetos" class="btn hero-btn">Ver Projetos</a>
+        <a href="/blog" class="btn hero-btn hero-btn-secondary">Ler Blog</a>
+      </div>
     </div>
   </div>
 </section>
 
 <script>
   const el = document.getElementById("hero-label")!;
-  const roles = ["Backend Developer", "C# .NET Dev", "Técnico em T.I"];
+  const roles = ["Software Developer", "Fullstack .NET", "Infra & Automação"];
   let ri = 0,
     ci = 0,
     deleting = false;
@@ -314,9 +319,16 @@ const roles = ["Backend Developer", "C# .NET Dev", "Técnico em T.I"];
     background: var(--bg-secondary);
   }
 
+  .hero-actions {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
   .hero-btn {
     display: inline-block;
-    margin-top: 2rem;
     padding: 11px 26px;
     background: transparent;
     border: 1.5px solid var(--accent);
@@ -327,10 +339,20 @@ const roles = ["Backend Developer", "C# .NET Dev", "Técnico em T.I"];
     text-decoration: none;
     border-radius: 6px;
     font-weight: 400;
-    transition: background 0.2s ease;
+    transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
   }
 
   .hero-btn:hover {
     background: color-mix(in srgb, var(--accent) 8%, transparent);
+  }
+
+  .hero-btn-secondary {
+    border-color: var(--border);
+    color: var(--text-primary);
+  }
+
+  .hero-btn-secondary:hover {
+    border-color: var(--accent);
+    color: var(--accent);
   }
 </style>
