@@ -4,10 +4,20 @@ import previewAryaInstallAutomation from "../assets/Projects/AryaInstallProject.
 import previewCostSystem3DPrinting from "../assets/Projects/CostSystemPrintProject.png";
 import previewMiniPlayer from "../assets/Projects/MiniPlayerProject.png";
 import previewTrucoLocal from "../assets/Projects/TrucoLocalProject.png";
+import previewVmPingNeo from "../assets/Projects/vmPingNeoProject.png";
 
 const projects = [
     {
         num: "01",
+        name: "vmPing-Neo",
+        desc: "Fork modernizado em .NET 10 (WPF) do vmPing para monitoramento contínuo de múltiplos hosts em dashboards NOC 24/7, com gráficos de latência em tempo real, temas e alertas visuais e sonoros.",
+        stack: ["C#", ".NET 10", "WPF"],
+        github: "https://github.com/Ramos902/vmPing-Neo",
+        demo: null,
+        preview: previewVmPingNeo,
+    },
+    {
+        num: "02",
         name: "MiniPlayer-YTMusic-Firefox",
         desc: "Extensão para Firefox que controla a reprodução do YouTube Music e YouTube diretamente a partir de um popup compacto.",
         stack: ["JavaScript", "WebExtensions", "Firefox"],
@@ -16,7 +26,7 @@ const projects = [
         preview: previewMiniPlayer,
     },
     {
-        num: "02",
+        num: "03",
         name: "Arya Install Automation",
         desc: "Script PowerShell de automação para instalação e inicialização do software Arya (Pixeon), desenvolvido para uso interno no Hospital Dr. Léo Orsi Bernardes.",
         stack: ["PowerShell", "Batch Script", "VBScript"],
@@ -25,7 +35,7 @@ const projects = [
         preview: previewAryaInstallAutomation,
     },
     {
-        num: "03",
+        num: "04",
         name: "CostSystem3DPrinting",
         desc: "Sistema de controle de custos para impressão 3D desenvolvido em Java com JavaFX, permitindo o gerenciamento de materiais, cálculos de custos e geração de relatórios.",
         stack: ["Java", "JavaFX", "CSS"],
@@ -34,7 +44,7 @@ const projects = [
         preview: previewCostSystem3DPrinting,
     },
     {
-        num: "04",
+        num: "05",
         name: "Truco-Local",
         desc: "Projeto pessoal de jogo de truco local desenvolvido em JavaScript, com foco em lógica de jogo e partidas rápidas no navegador.",
         stack: ["JavaScript", "HTML", "CSS"],
@@ -43,7 +53,7 @@ const projects = [
         preview: previewTrucoLocal,
     },
     {
-        num: "05",
+        num: "06",
         name: "ReceiteMe",
         desc: "Projeto desenvolvido como Trabalho de Conclusão de Curso (TCC) no curso técnico em Informática para compartilhamento de receitas personalizadas.",
         stack: ["PHP", "MySQL", "Web"],
