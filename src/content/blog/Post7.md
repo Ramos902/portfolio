@@ -21,7 +21,7 @@ No começo foi algo realmente diferente, mas para melhor. O sistema é muito flu
 | **Acer NitroSense** | Sem suporte oficial | Usei o [Div-Acer-Manager-Max (DAMM)](https://github.com/PXDiv/Div-Acer-Manager-Max) com ajustes da [issue #209](https://github.com/PXDiv/Div-Acer-Manager-Max/issues/209) |
 | **NVIDIA + Fortnite** | Pede driver assinado (Secure Boot) | Segui tutoriais de *Universal Blue* para assinar o driver no Fedora |
 | **DaVinci Resolve** | Não consegui substituir | Mantive **dual boot** com Windows |
-| **Parsec** | Sem a mesma praticidade | Troquei por **Apache Guacamole + RDP** (tem tutorial aqui no blog) |
+| **Parsec** | Sem a mesma praticidade | Troquei por **Apache Guacamole + RDP** ([tem tutorial aqui no blog](/blog/Post6.md)) |
 | **Câmera do notebook** | Não funcionava no início | Só consegui configurar usando o **Antigravity CLI** |
 | **Periféricos** (MCCHOSE V9 PRO, Ajazz a920, Delux m900 pro) | Funcionavam no básico | Faltou software para ajustar DPI, áudio e bateria |
 
@@ -31,9 +31,9 @@ Os periféricos (fone MCCHOSE V9 PRO, teclado Ajazz a920 e mouse Delux m900 pro)
 
 O programa que mais fez falta mesmo foi o **Acer NitroSense**. Tentei usar o [Div-Acer-Manager-Max (DAMM)](https://github.com/PXDiv/Div-Acer-Manager-Max), mas ele ainda não funcionava direito para o meu computador. Acabei corrigindo algumas coisas que influenciavam nisso na [issue #209](https://github.com/PXDiv/Div-Acer-Manager-Max/issues/209) para conseguir usar como contorno, mas a experiência não foi legal. Só para conseguir ver a temperatura do processador e controlar as ventoinhas da GPU pelo DAMM foram mais dois dias de trabalho.
 
-Na parte de programas, não consegui sair do **DaVinci Resolve**, então fiquei com o dual boot instalado para não travar minhas edições. Já no lugar do **Parsec**, montei uma contrapartida com **Apache Guacamole + RDP**.
+Na parte de programas, não consegui sair do **DaVinci Resolve**, então fiquei com o dual boot instalado para não travar minhas edições. Já no lugar do **Parsec**, montei uma contrapartida com [**Apache Guacamole + RDP**](/blog/Post6.md).
 
-Nos jogos, alguns rodam até com mais fluidez do que no Windows, mas outros dão trabalho. Para jogar **Fortnite**, por exemplo, precisei de um driver assinado, o que originalmente não vem pronto no Fedora. Tive que seguir tutoriais para instalar os drivers NVIDIA no Fedora com Secure Boot (via Universal Blue), o que demorou bastante, mas pelo menos funcionou.
+Nos jogos, alguns rodam até com mais fluidez do que no Windows, mas outros dão trabalho. Para jogar **Fortnite**, por exemplo, precisei de um driver assinado, o que originalmente não vem pronto no Fedora. Tive que seguir tutoriais para instalar os drivers NVIDIA no Fedora com Secure Boot (via Universal Blue, usando [este guia do Chris Titus Tech](https://christitus.com/play-fortnite-on-fedora-linux-with-eac-v2/) como referência), o que demorou bastante, mas pelo menos funcionou.
 
 ## Prós (Terminal, SSH, Docker e redes)
 
