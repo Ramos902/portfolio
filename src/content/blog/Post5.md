@@ -117,7 +117,7 @@ Representação de diagrama da inserção dos dados do novo Aluno.
 
 ### 4. Lógica de Inserção na Lista (apontando `proximo` para a cabeça)
 
-Para entendermos esse passo, é importante ter em mente a diferença entre **heap** e **stack** — se não estiver familiarizado com esses conceitos, confira o [post sobre Stack e Heap](/portfolio/blog/Post4). O ponteiro `novo` existe na stack (escopo local da função), enquanto a struct alocada com `malloc` vive na heap. Ao fazer `novo->proximo = cabeca`, garantimos que o novo nó aponte para o elemento que era o primeiro da lista até então, preservando o restante da cadeia antes de atualizar a cabeça.
+Para entendermos esse passo, é importante ter em mente a diferença entre **heap** e **stack** — se não estiver familiarizado com esses conceitos, confira o [post sobre Stack e Heap](/blog/stack-e-heap-gerenciamento-de-memoria-em-c). O ponteiro `novo` existe na stack (escopo local da função), enquanto a struct alocada com `malloc` vive na heap. Ao fazer `novo->proximo = cabeca`, garantimos que o novo nó aponte para o elemento que era o primeiro da lista até então, preservando o restante da cadeia antes de atualizar a cabeça.
 
 ```c
 void inserirAlunoInicio() {

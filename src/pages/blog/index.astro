@@ -2,6 +2,7 @@
 import { getCollection, type CollectionEntry } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
 import HeaderBlog from "../../components/HeaderBlog.astro";
+import { slugifyTitle } from "../../utils/slug";
 
 type Post = CollectionEntry<"blog">;
 
@@ -46,7 +47,7 @@ for (const post of posts) {
                                     data-body={post.body?.toLowerCase() ?? ""}
                                 >
                                     <a
-                                        href={`/blog/${post.id}`}
+                                        href={`/blog/${slugifyTitle(post.data.title)}`}
                                         class="post-link"
                                     >
                                         <div class="post-header-row">

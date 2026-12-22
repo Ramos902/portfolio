@@ -3,11 +3,12 @@ import { getCollection, render, type CollectionEntry } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
 import HeaderBlog from "../../components/HeaderBlog.astro";
 import BlogPost from "../../components/BlogPost.astro";
+import { slugifyTitle } from "../../utils/slug";
 
 export async function getStaticPaths() {
     const posts = await getCollection("blog");
     return posts.map((post: CollectionEntry<"blog">) => ({
-        params: { slug: post.id },
+        params: { slug: slugifyTitle(post.data.title) },
         props: { post },
     }));
 }
