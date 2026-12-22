@@ -1,41 +1,52 @@
 ---
 postId: 7
 title: "6 meses usando Linux no dia a dia: reflexões sobre Fedora e GNOME"
-description: "Relato pessoal de 6 meses usando Fedora com GNOME: Prós e contras da minha experiencia"
+description: "Relato sincero de 6 meses usando Fedora com GNOME."
 date: 2026-12-22
-tags: ["Linux", "Fedora", "GNOME", "Docker", "Redes"]
+tags: ["Linux", "Fedora", "GNOME", "Windows", "Docker", "Redes"]
 ---
 
-Faz 6 meses que passei a usar Linux no dia a dia com **Fedora + GNOME**, e resolvi anotar um pouco do que foi essa experiência até aqui.
+Faz 6 meses que passei a usar Linux no dia a dia com **Fedora + GNOME**, e resolvi anotar como foi essa experiência até aqui e por que estou voltando para o Windows.
 
 ![Fastfetch do meu setup no Fedora 45 com GNOME](./assets/Post7/image.png)
 
-No começo foi algo realmente diferente, mas para melhor. O sistema é muito fluido, o GNOME tem uma interface limpa e tudo responde rápido. A adaptação visual e de uso geral foi bem tranquila, o que acabou me dando dor de cabeça mesmo foram coisas mais específicas da minha rotina.
+![Meu rice no Fedora com GNOME](./assets/Post7/rice.png)
 
-## Drivers, jogos e programas do dia a dia
+No começo foi algo realmente diferente, mas para melhor. O sistema é muito fluido, o GNOME tem uma interface limpa e tudo responde rápido. A adaptação visual foi bem tranquila, mas com o tempo os problemas específicos do meu setup e da minha rotina começaram a pesar.
 
-Os principais problemas que enfrentei foram com **drivers**, **jogos** e alguns programas que eu já usava diariamente no Windows, principalmente o **Parsec** e o **DaVinci Resolve**.
+## Resumo do meu setup no Fedora 45
 
-Não foi nada que me fizesse desistir, mas exigiu procurar alternativas. No lugar do Parsec, por exemplo, acabei montando uma contrapartida com **Apache Guacamole + RDP** (inclusive já postei um tutorial disso aqui no blog). Para edição de vídeo, fui testando outros editores até achar opções que funcionassem bem no meu setup sem tanta complicação. Drivers NVIDIA e de outros periféricos do meu setup não funcionaram bem ou nem chegaram a funcionar, Fone MCCHOSE V9 PRO (não há driver), Teclado Ajazz a920 (não há driver), Câmera integrada do notebook (somente com Antigravity CLI instalou), Mouse Delux m900 pro (não há driver).
+| Item / Programa | Como foi no Fedora | O que eu fiz |
+| :--- | :--- | :--- |
+| **Acer NitroSense** | Sem suporte oficial | Usei o [Div-Acer-Manager-Max (DAMM)](https://github.com/PXDiv/Div-Acer-Manager-Max) com ajustes da [issue #209](https://github.com/PXDiv/Div-Acer-Manager-Max/issues/209) |
+| **NVIDIA + Fortnite** | Pede driver assinado (Secure Boot) | Segui tutoriais de *Universal Blue* para assinar o driver no Fedora |
+| **DaVinci Resolve** | Não consegui substituir | Mantive **dual boot** com Windows |
+| **Parsec** | Sem a mesma praticidade | Troquei por **Apache Guacamole + RDP** (tem tutorial aqui no blog) |
+| **Câmera do notebook** | Não funcionava no início | Só consegui configurar usando o **Antigravity CLI** |
+| **Periféricos** (MCCHOSE V9 PRO, Ajazz a920, Delux m900 pro) | Funcionavam no básico | Faltou software para ajustar DPI, áudio e bateria |
 
-## O terminal no dia a dia: rápido para umas coisas, lento para outras
+## Contras (Drivers, NitroSense e jogos)
 
-Outro ponto forte desses 6 meses foi o quanto melhorei usando o **terminal**. Fazer várias tarefas direto por linha de comando virou algo natural e me deu muito mais agilidade em boa parte do trabalho.
+Os periféricos (fone MCCHOSE V9 PRO, teclado Ajazz a920 e mouse Delux m900 pro) nunca falharam no uso básico, mas senti falta de poder configurar as coisas neles. A câmera integrada do notebook também deu trabalho e só foi instalada com o Antigravity CLI.
 
-Só que também percebi o outro lado disso. O que passou a ser ótimo no terminal, para algumas tarefas simples acabou ficando mais demorado. Copiar e colar um arquivo, ou mover vários arquivos de um lado para o outro, muitas vezes dá mais trabalho digitando comando do que simplesmente arrastar e mover no Windows. Hoje eu tento não forçar a barra: uso o terminal onde ele realmente ajuda, e o gerenciador de arquivos quando é mais prático.
+O programa que mais fez falta mesmo foi o **Acer NitroSense**. Tentei usar o [Div-Acer-Manager-Max (DAMM)](https://github.com/PXDiv/Div-Acer-Manager-Max), mas ele ainda não funcionava direito para o meu computador. Acabei corrigindo algumas coisas que influenciavam nisso na [issue #209](https://github.com/PXDiv/Div-Acer-Manager-Max/issues/209) para conseguir usar como contorno, mas a experiência não foi legal. Só para conseguir ver a temperatura do processador e controlar as ventoinhas da GPU pelo DAMM foram mais dois dias de trabalho.
 
-## Docker, firewall, DNS e rede
+Na parte de programas, não consegui sair do **DaVinci Resolve**, então fiquei com o dual boot instalado para não travar minhas edições. Já no lugar do **Parsec**, montei uma contrapartida com **Apache Guacamole + RDP**.
 
-Onde eu senti mais evolução técnica foi no controle do próprio ambiente. Usando Linux todo dia, aprendi bastante sobre como gerenciar ambientes e **containers Docker** para hospedar serviços, além de ter um controle bem melhor sobre configurações de **firewall, DNS e rede** em geral.
+Nos jogos, alguns rodam até com mais fluidez do que no Windows, mas outros dão trabalho. Para jogar **Fortnite**, por exemplo, precisei de um driver assinado, o que originalmente não vem pronto no Fedora. Tive que seguir tutoriais para instalar os drivers NVIDIA no Fedora com Secure Boot (via Universal Blue), o que demorou bastante, mas pelo menos funcionou.
 
-São coisas que antes eu até mexia, mas que no Linux ficaram muito mais diretas de configurar, testar e resolver quando dá algum problema.
+## Prós (Terminal, SSH, Docker e redes)
 
-No geral, esses 6 meses valeram bastante a pena. Ainda tem seus perrengues de vez em quando com compatibilidade ou algum programa específico, mas o ganho de controle sobre o sistema e o aprendizado no dia a dia compensaram muito a troca.
+Onde eu realmente senti evolução foi no uso do **terminal**. Usei muito para conexões **SSH** e para hospedar serviços em containers **Docker**, além de perceber uma evolução boa com **Git e GitHub** e um controle bem melhor de **firewall, DNS e rede** em geral.
+
+Mesmo gostando de fazer várias tarefas pelo terminal, coisas simples do dia a dia acabavam ficando mais demoradas. Copiar e colar um arquivo ou mover vários arquivos de lugar dá mais trabalho digitando comandos do que simplesmente arrastar e mover no Windows.
 
 ## Por que estou voltando para o Windows
 
-Mesmo com tudo que aprendi, estou voltando para o Windows porque prefiro **estabilidade** no uso diário.
+Mesmo com tudo que aprendi, estou voltando para o Windows porque prefiro **estabilidade**.
 
-Além do trabalho extra com jogos e programas específicos, problemas de **balanceamento de recursos** do computador acabaram sendo recorrentes. Um exemplo claro é a **Steam** puxando toda a internet sozinha e deixando o **Chrome** de lado, entre outros casos parecidos que vão cansando no dia a dia.
+Além do trabalho com jogos e drivers, começaram a aparecer outros gargalos que às vezes passavam despercebidos. Tive problemas com extensões do GNOME que geravam erros e simplesmente deslogavam minha sessão por causa de crashes, e também casos de balanceamento de recursos do computador, como a **Steam** puxando toda a internet sozinha e deixando o **Chrome** de lado.
 
-Não considero esses 6 meses tempo perdido, muito pelo contrário: o aprendizado com terminal, Docker e redes vai comigo. Mas, para a minha rotina hoje, a estabilidade e a praticidade do Windows ainda falam mais alto.
+Um dev pode usar qualquer distro Linux tranquilamente, e para jogar em títulos otimizados para Linux a fluidez até compensa. Linux é bom, e se todas as empresas se voltassem a criar e melhorar ferramentas para múltiplos sistemas, em vez de focar só em Mac e Windows, ele seria perfeito. Mas para o que eu preciso hoje, a estabilidade do Windows ainda fala mais alto.
+
+No fim, o sistema em si não importa, o que importa é o que você faz com ele. Mesmo voltando para o Windows no meu computador principal, ainda vou manter meu servidor pessoal utilizando **Fedora Server**, porque é onde, sem sombra de dúvidas, ele se sai melhor.
