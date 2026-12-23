@@ -6,8 +6,8 @@ const { title, description } = Astro.props;
 
 const base = import.meta.env.BASE_URL;
 
-const ogTitle = title ? `${title} - Ramos Portfólio` : "João Pedro Ramos - Desenvolvedor Backend .NET & C#";
-const ogDescription = description || "Portfólio de João Pedro Ramos, desenvolvedor backend com foco em .NET e C#. Experiência com APIs REST, PostgreSQL, Angular e Docker.";
+const ogTitle = title ? `${title} - Ramos Portfólio` : "João Pedro Ramos - Software Developer";
+const ogDescription = description || "Portfólio de João Pedro Ramos, Software Developer com foco em .NET, C#, Docker e infraestrutura.";
 const ogUrl = Astro.url.href;
 ---
 
@@ -29,7 +29,7 @@ const ogUrl = Astro.url.href;
 		<!-- Open Graph (WhatsApp, Discord, LinkedIn...) -->
 		<meta property="og:title" content={ogTitle} />
 		<meta property="og:description" content={ogDescription} />
-		<meta property="og:image" content="https://ramos902.github.io/portfolio/og-image.png" />
+		<meta property="og:image" content="https://joao-ramos.dev/og-image.png?v=2" />
 		<meta property="og:url" content={ogUrl} />
 		<meta property="og:type" content="website" />
 		<meta property="og:locale" content="pt_BR" />
